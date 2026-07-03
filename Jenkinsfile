@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo "Build triggered by GitHub Webhook!"
+                echo "Build triggered by GitHub Webhook! successful"
             }
         }
     }
